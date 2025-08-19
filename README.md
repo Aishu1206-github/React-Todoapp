@@ -1,1 +1,1 @@
-# React-Todoapp
+# React-Todo application
